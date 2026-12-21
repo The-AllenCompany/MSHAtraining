@@ -99,6 +99,24 @@ test('November 2026 MSHA alerts and final reports are hosted locally in their mo
   assert.match(modulesPartTwo, /section-56\.3200/);
 });
 
+test('December 2026 MSHA floor access hatches safety alert is hosted locally in the Module 5 fall protection section', () => {
+  const file = 'msha-2026-12-18-floor-access-hatches-safety-alert.pdf';
+  const full = path.join(root, 'assets', 'docs', file);
+  assert.ok(fs.existsSync(full), `${file} is in assets/docs`);
+  assert.equal(fs.readFileSync(full).subarray(0, 5).toString(), '%PDF-', `${file} is a real PDF`);
+  const start = modulesPartOne.indexOf('id: 5,');
+  const end = modulesPartOne.indexOf('\n    id: 6,', start + 1);
+  const moduleFive = modulesPartOne.slice(start, end === -1 ? undefined : end);
+  assert.ok(moduleFive.includes(`/assets/docs/${file}`), `${file} is linked from module 5`);
+  const fallStart = moduleFive.indexOf('<h3>Fall Protection: A Complete System</h3>');
+  const alertAt = moduleFive.indexOf('Floor Access Hatches and Openings (December 2026)');
+  const nioshAt = moduleFive.indexOf('<h3>Current NIOSH Practice Tools</h3>');
+  assert.ok(fallStart !== -1 && alertAt > fallStart && alertAt < nioshAt, 'alert sits in the fall protection section');
+  assert.match(moduleFive, /56\/57\.11012/);
+  assert.match(moduleFive, /caution tape are not barriers/i);
+  assert.match(moduleFive, /100 percent tie-off/);
+});
+
 test('trial-ready resources include the official miners rights handout and three site aerial views', () => {
   assert.ok(fs.existsSync(path.join(root, 'assets', 'docs', 'msha-miners-rights-trifold.pdf')));
   assert.match(modulesPartOne, /\/assets\/docs\/msha-miners-rights-trifold\.pdf/);
@@ -366,7 +384,9 @@ test('all 158 active videos (104 embedded + 54 self-hosted) are unique and retir
   assert.equal(ids.filter(id => id === 'AU07-U96dfw').length, 0);
   assert.match(context.retiredIds['AU07-U96dfw'], /Module 3|Powtoon|Cleveland/i);
   assert.ok(ids.includes('WTKCluA6lgE'));
-  assert.ok(ids.includes('106597590'));
+  assert.ok(ids.includes('VlhrgZhrur8'));
+  assert.equal(ids.filter(id => id === '106597590').length, 0);
+  assert.match(context.retiredIds['106597590'], /Cleveland Potash|404|unavailable/i);
   assert.ok(ids.includes('1JfkPpr6sRM'));
   assert.equal(ids.filter(id => id === 'zfuxPqg3z38').length, 0);
   assert.equal(ids.filter(id => id === 'ZhTZKsI3-eY').length, 0);
@@ -556,15 +576,18 @@ test('all 8 retained pre-existing embeds use the tracked managed player system',
   assert.match(app, /iframe\.setAttribute\('tabindex', '-1'\)/);
 });
 
-test('Module 3 sequence is Sunshine sting, Sunshine, Cleveland Potash W65, 1980 NCB filter self-rescuer, Arrowsmith extended lesson, then the Allen W65 lessons', () => {
+test('Module 3 sequence is Sunshine sting, Sunshine, ISH24 MSA self-rescuer, 1980 NCB filter self-rescuer, Arrowsmith extended lesson, then the Allen W65 lessons', () => {
   const context = {};
   new vm.Script(videoLibrary + '\nthis.videos = REQUIRED_VIDEOS; this.sequences = MODULE_VIDEO_SEQUENCE; this.guidance = VIDEO_TRAINING_GUIDANCE;')
     .runInNewContext(context);
-  assert.deepEqual([...context.sequences[3]], ['kbHxdV_uZV8', 'WTKCluA6lgE', '106597590', '1JfkPpr6sRM', 'tAE5lPOPm8w', 'allen-m3-1', 'allen-m3-2']);
-  const cleveland = context.videos.find(video => video.id === '106597590');
-  assert.equal(cleveland.provider, 'vimeo');
-  assert.equal(cleveland.durationSeconds, 332);
-  assert.match(cleveland.title, /Cleveland Potash/);
+  assert.deepEqual([...context.sequences[3]], ['kbHxdV_uZV8', 'WTKCluA6lgE', 'VlhrgZhrur8', '1JfkPpr6sRM', 'tAE5lPOPm8w', 'allen-m3-1', 'allen-m3-2']);
+  const ish24 = context.videos.find(video => video.id === 'VlhrgZhrur8');
+  assert.notEqual(ish24.provider, 'vimeo');
+  assert.equal(ish24.durationSeconds, 327);
+  assert.match(ish24.title, /ISH24/);
+  assert.match(ish24.title, /MSA Self Rescuer/);
+  assert.match(ish24.description, /Australian servicing intervals/);
+  assert.match(ish24.description, /do not teach those as MSHA rules/i);
   const ncb = context.videos.find(video => video.id === '1JfkPpr6sRM');
   assert.equal(ncb.durationSeconds, 408);
   assert.match(ncb.title, /1980 NCB/);
@@ -579,10 +602,11 @@ test('Module 3 sequence is Sunshine sting, Sunshine, Cleveland Potash W65, 1980 
   assert.match(arrowsmithGuide, /2014/);
   assert.match(arrowsmithGuide, /fresh air/);
   assert.doesNotMatch(videoLibrary, /Raubach|98555798/);
-  const clevelandGuide = `${context.guidance['106597590'].focus} ${context.guidance['106597590'].scope}`;
-  assert.match(clevelandGuide, /W65/);
-  assert.match(clevelandGuide, /Boulby|Cleveland Potash/i);
-  assert.match(clevelandGuide, /UK/);
+  const ish24Guide = `${context.guidance.VlhrgZhrur8.focus} ${context.guidance.VlhrgZhrur8.scope}`;
+  assert.match(ish24Guide, /W65/);
+  assert.match(ish24Guide, /ISH24/);
+  assert.match(ish24Guide, /Australian/);
+  assert.match(ish24Guide, /not teach those as MSHA rules/i);
   const ncbGuide = `${context.guidance['1JfkPpr6sRM'].focus} ${context.guidance['1JfkPpr6sRM'].scope}`;
   assert.match(ncbGuide, /hopcalite/i);
   assert.match(ncbGuide, /1918/);
@@ -615,7 +639,8 @@ test('training content is W65-specific and contains no SCSR material', () => {
   assert.match(modulesPartOne, /does not protect in an oxygen-deficient atmosphere/i);
   assert.doesNotMatch(source, /Fred Raubach|98555798|13:39/);
   assert.doesNotMatch(modulesPartOne, /Fred Raubach|98555798|optional instructor Vimeo|instructor may also show/);
-  assert.match(modulesPartOne, /Cleveland Potash/);
+  assert.match(modulesPartOne, /ISH24/);
+  assert.doesNotMatch(modulesPartOne, /Cleveland Potash/);
   assert.match(modulesPartOne, /hopcalite/i);
   assert.doesNotMatch(modulesPartOne, /Video 2 – Official MSA W65 Visual Review/);
   assert.doesNotMatch(modulesPartOne, /Z33qMr0CobM/);

@@ -257,13 +257,12 @@ const REQUIRED_VIDEOS = [
     description: "NIOSH historical case study of the 1972 Sunshine Mine fire, emergency response, and lessons that shaped metal/nonmetal safety."
   },
   {
-    id: "106597590",
+    id: "VlhrgZhrur8",
     moduleId: 3,
-    provider: "vimeo",
-    title: "Cleveland Potash - W65 Self Rescuer",
-    author: "Ithica / IthicaFilms",
-    durationSeconds: 332,
-    description: "Donning and how-it-works film of the actual MSA W65 (mouthpiece, nose clip, filter canister) shot at Boulby UK potash mine."
+    title: "ISH24 MSA Self Rescuer - Safe Use and Maintenance",
+    author: "ISH24",
+    durationSeconds: 327,
+    description: "2019 English demonstration of safe use and maintenance of the MSA filter self-rescuer, the same class of device as the MSA W65. Note: this Australian video quotes Australian servicing intervals (annual pressure testing and a 5-year internal inspection); do not teach those as MSHA rules. Follow this mine's procedures and current MSA instructions."
   },
   {
     id: "1JfkPpr6sRM",
@@ -873,7 +872,8 @@ const VIDEO_CONTENT_DUPLICATES = {
 };
 
 const RETIRED_VIDEO_IDS = {
-  "AU07-U96dfw": "Removed from the Module 3 required sequence; English MSA W65 Powtoon donning animation replaced by Cleveland Potash W65 footage.",
+  "AU07-U96dfw": "Removed from the Module 3 required sequence; English MSA W65 Powtoon donning animation replaced by real MSA W65 footage.",
+  "106597590": "Removed from the Module 3 required sequence; the Cleveland Potash W65 Self Rescuer Vimeo video no longer exists (404). Replaced by the English ISH24 MSA Self Rescuer - Safe Use and Maintenance video VlhrgZhrur8.",
   "Z33qMr0CobM": "Removed at instructor request; Spanish visual of the MSA W65.",
   MziZesbb32Q: "Replaced by the newer CDC/NIOSH head-protection presentation.",
   W4uQqiHnXUI: "Retired to preserve instructional time for the current fall-protection sequence.",
@@ -903,7 +903,7 @@ const PRE_EXISTING_VIDEO_IDS = new Set([
 
 const MODULE_VIDEO_SEQUENCE = {
   2: ["F7AOWLOOT-U", "DxB7g_y15FI", "n1pqUaXdJ6k", "TM8DYUKbjsw", "WrnHZK9GhlM", "VEOVVx3rDyI", "eEj1JOVu_eY", "SN4Sfuhvs2Y"],
-  3: ["kbHxdV_uZV8", "WTKCluA6lgE", "106597590", "1JfkPpr6sRM", "tAE5lPOPm8w"],
+  3: ["kbHxdV_uZV8", "WTKCluA6lgE", "VlhrgZhrur8", "1JfkPpr6sRM", "tAE5lPOPm8w"],
   4: ["g9MmOSqs8yI", "sQm4pSm4ucQ", "-bQichZvk20", "toT_5FdFDms", "E8r4mtH5Iis", "OK1LRqjlzkA", "fKyMEEy9yGI", "Gtt8DpHyFxg", "NH7vatxj_t0", "q_4q8lm0tCs", "p_vsrhxIlR8", "mSt9lHz22xM", "NjHDUhWA6Lo", "yEwFZHVLsso", "ZrnWnmhGpQY", "aMfhfqh8uzw", "1JJQiwtQcWY"],
   5: ["H2J5MDUAMTk", "Oaxs7EEIp4k", "GSPRVJsu3_A", "qDDg-CbOTmw", "addOUsx6760", "oJ834e9wDQ4", "-80slHn8zYg", "U4z5RGpH0Pc", "WTBxoZmAqIc", "4MjKwOI2LrE", "Xbgfex8Dz4o", "roF1rTRFErE", "McxLFYRP8Fk", "DfiBLI8lGM8", "kJ6xIsy7WNM", "TEf1Tsx_3MA", "seuWV6qTl4k", "cW85eKNxR7c", "XBVQongE3V0", "RBmYGDwzfWU", "_s2x4dmQgjU", "2cyQ5QTPOek", "9wnDBLifDB4"],
   6: ["m9yYUuMG-kE", "LQIgql3q6Ek", "vWssDu6TkXo", "e8mGpQ9W4_w", "j9DNL0DnKmU", "IGb20ZDbjkY"],
@@ -923,7 +923,7 @@ const VIDEO_SEQUENCE_TRANSITIONS = {
   "QGkT8Ahh1-E": "This presenter is labeled Part 46 (surface). Use it for statutory rights and 105(c) ideas only. This course is Part 48 underground limestone. Current Mine Act, the Part 48 plan, and instructor control.",
   "eEj1JOVu_eY": "Use this as a second pass on the same rights, not new law. Protected activities, reporting, and 105(c) still follow the current Mine Act, this Part 48 plan, and the instructor.",
   "SN4Sfuhvs2Y": "Finish the sequence with a brief statutory-rights review that reinforces the key protections to remember.",
-  "106597590": "Sunshine showed why delayed escape and missing self-rescue killed 91 metal miners. Now watch how the MSA W65 you carry actually works and how to don it—mouthpiece, nose clip, filter canister—on a real unit at Cleveland Potash.",
+  "VlhrgZhrur8": "Sunshine showed why delayed escape and missing self-rescue killed 91 metal miners. Now watch how the MSA filter self-rescuer you carry actually works, how to don it, and how it is maintained. This Australian video quotes Australian servicing intervals; those are not MSHA rules.",
   "1JfkPpr6sRM": "You have seen the W65 you carry. This 1980 NCB film is the same class of hopcalite filter self-rescuer: old proven technology that still does the same job. Learn how and when to use it, and remember UK service rules are not the inspection intervals used here.",
   "tAE5lPOPm8w": "The NCB film showed that a hopcalite filter self-rescuer is old proven technology that still works: it turns carbon monoxide into carbon dioxide but does not make oxygen. Now extend that short visual review into a fuller discussion of self-rescuer readiness, correct donning, limitations, and immediate escape actions.",
   "sQm4pSm4ucQ": "After the classic brass board, see how modern tag-board accountability still serves the same purpose: know who is underground before a blast or emergency.",
@@ -1033,9 +1033,9 @@ const VIDEO_TRAINING_GUIDANCE = {
     focus: "Listen for miners' protected rights, personal responsibilities, hazard-reporting options, and protections against retaliation.",
     scope: "This presenter is labeled Part 46 (surface). Use it for statutory rights and 105(c) ideas only. This course is Part 48 underground limestone. Current Mine Act, Part 48 plan, and instructor control."
   },
-  "106597590": {
-    focus: "This Cleveland Potash film is the W65 donning and how-it-works clip for the device you carry. Watch the actual MSA W65: mouthpiece, nose clip, and filter canister. Shot at Boulby UK potash mine by Ithica / IthicaFilms.",
-    scope: "This is the same MSA W65 class used at Allen Company underground limestone operations. It converts carbon monoxide; it does not make oxygen and will not protect in oxygen-deficient air. UK service and inspection intervals shown in the film are not the U.S. MSHA or current MSA intervals for these sites. Follow this mine's procedures, current MSA instructions, and hands-on practice with the approved W65 trainer."
+  "VlhrgZhrur8": {
+    focus: "This 2019 ISH24 video replaced the Cleveland Potash W65 film, which is no longer available on Vimeo. It is the MSA filter self-rescuer safe-use and maintenance clip for the device you carry. Watch how the MSA filter self-rescuer is checked, opened, and donned: mouthpiece, nose clip, and filter canister.",
+    scope: "This is the same MSA filter self-rescuer class as the MSA W65 used at Allen Company underground limestone operations. It converts carbon monoxide; it does not make oxygen and will not protect in oxygen-deficient air. Note: this is an Australian video, and it quotes Australian servicing intervals (annual pressure testing and a 5-year internal inspection). Do not teach those as MSHA rules. Follow this mine's procedures, current MSA instructions, and hands-on practice with the approved W65 trainer."
   },
   "NH7vatxj_t0": { focus: "Look for blind spots, positive communication, safe positioning, traffic controls, and choices that keep people out of the line of fire." },
   "yEwFZHVLsso": { focus: "Identify conveyor guards, safe crossings, emergency stops, stored energy, and when lockout/tagout is required." },
@@ -1148,7 +1148,7 @@ const VIDEO_TRAINING_GUIDANCE = {
   "2cyQ5QTPOek": { focus: "Identify unstable slopes, hidden voids, bridging, engulfment, dumping hazards, and safe loader and pedestrian positioning around stockpiles." },
   "1u6c7YMgkB8": { focus: "Understand how benching and pillar geometry can contribute to progressive or massive collapse and why exclusion zones and plan compliance matter." },
   "WTKCluA6lgE": {
-    focus: "Watch this first as the historical why. Next two videos are the device you carry (Cleveland Potash W65) then hopcalite how/when (1980 NCB). Study the historical WHY we carry self-rescuers. On May 2, 1972, the Sunshine Mine fire produced carbon monoxide that killed 91 metal miners after delayed evacuation, unclear overall command, smoke in the intakes, and inadequate self-rescue preparation.",
+    focus: "Watch this first as the historical why. Next two videos are the device you carry (ISH24 MSA filter self-rescuer) then hopcalite how/when (1980 NCB). Study the historical WHY we carry self-rescuers. On May 2, 1972, the Sunshine Mine fire produced carbon monoxide that killed 91 metal miners after delayed evacuation, unclear overall command, smoke in the intakes, and inadequate self-rescue preparation.",
     scope: "NIOSH identifies this disaster as a catalyst for the 1977 Mine Act and MSHA metal/nonmetal reforms. Connect the case to prompt evacuation, emergency drills, self-rescue preparation, ventilation and fire controls, stronger enforcement, and the creation of MSHA. Historical equipment shown in the film is not the MSA W65 used at these operations; current site plans and W65 instruction control here."
   },
   "1JfkPpr6sRM": {
