@@ -142,8 +142,8 @@ const MODULES_PART_1 = [
       </div>
       <div class="content-section">
         <h3>Why These Operations Carry a Filter Self-Rescuer</h3>
-        <p>Start with the short MSHA Sunshine sting (why we carry a self-rescuer), then the full NIOSH Sunshine Mine case study as the historical why. Next are the device you carry (Cleveland Potash W65) and hopcalite how/when (1980 NCB). On May 2, 1972, delayed evacuation, unclear command, smoke in the intakes, and inadequate self-rescue preparation left 91 metal miners dead from carbon monoxide. NIOSH identifies that fire as a catalyst for the 1977 Mine Act and MSHA metal/nonmetal reforms. The film is historical context—not a picture of the MSA W65 you carry here.</p>
-        <p>Video 2 is the Cleveland Potash W65 donning and how-it-works film, shot at Boulby UK potash mine on the actual MSA W65 (mouthpiece, nose clip, filter canister). Video 3 is the 1980 NCB training film on the hopcalite filter self-rescuer—old proven technology that still does the same job. The last video is a 2014 general self-rescuer lesson by Frank Arrowsmith that extends the review of inspection, donning, limitations, and immediate escape; where it differs, the current MSA W65 instructions and this mine's plan control. Both UK films may show UK service or inspection intervals; those are not the U.S. MSHA or current MSA rules used at these Allen Company underground limestone operations.</p>
+        <p>Start with the short MSHA Sunshine sting (why we carry a self-rescuer), then the full NIOSH Sunshine Mine case study as the historical why. Next are the device you carry (ISH24 MSA filter self-rescuer) and hopcalite how/when (1980 NCB). On May 2, 1972, delayed evacuation, unclear command, smoke in the intakes, and inadequate self-rescue preparation left 91 metal miners dead from carbon monoxide. NIOSH identifies that fire as a catalyst for the 1977 Mine Act and MSHA metal/nonmetal reforms. The film is historical context—not a picture of the MSA W65 you carry here.</p>
+        <p>Video 2 is the 2019 ISH24 video <em>MSA Self Rescuer - Safe Use and Maintenance</em>, an English demonstration of safe use and maintenance of the MSA filter self-rescuer (mouthpiece, nose clip, filter canister). It replaced the earlier W65 film, which is no longer available on Vimeo. Video 3 is the 1980 NCB training film on the hopcalite filter self-rescuer—old proven technology that still does the same job. The last video is a 2014 general self-rescuer lesson by Frank Arrowsmith that extends the review of inspection, donning, limitations, and immediate escape; where it differs, the current MSA W65 instructions and this mine's plan control. The ISH24 video is Australian and quotes Australian servicing intervals (annual pressure testing and a 5-year internal inspection); do not teach those as MSHA rules. The 1980 NCB film may show UK service or inspection intervals, which are also not the U.S. MSHA or current MSA rules used at these Allen Company underground limestone operations.</p>
         <p>The 1980 NCB film is a UK coal National Coal Board film. Allen Company sites are underground limestone (Boonesboro / Clover Bottom / Dix River Stone). Device class is a hopcalite filter self-rescuer, the same idea as the MSA W65. These operations do not issue oxygen-generating escape devices. Do not treat coal refuge or UK inspection intervals as local procedure.</p>
       </div>
       <div class="content-section">
@@ -160,7 +160,7 @@ const MODULES_PART_1 = [
       <div class="content-section">
         <h3>Old Proven Technology That Still Works</h3>
         <p>Hopcalite was discovered in 1918 at Johns Hopkins and the University of California during World War I (the name is Hop + Cal). Belt-worn mining filter self-rescuers of this type showed up around 1960. MSA leaflets point to a German origin; in the UK the NCB and MSA were involved. After carbon monoxide deaths at Whitehaven (1947) and Creswell (1950), the UK ran trials in 1953 and 1962, then in 1967 issued the MSA 230 so every man underground carried one. A heat exchanger was added in 1968 because the reaction gets hot. By the 1970s it was a legal carry requirement in UK mines. The 1980 NCB film is that generation of training.</p>
-        <p>The MSA W65 you carry is the same class of device. Don it for carbon monoxide from a fire or blast fumes, keep it on until fresh air, and know it does not work if the air is oxygen-deficient. Follow this mine's U.S. inspection, carrying, and replacement rules—not the UK intervals in the films.</p>
+        <p>The MSA W65 you carry is the same class of device. Don it for carbon monoxide from a fire or blast fumes, keep it on until fresh air, and know it does not work if the air is oxygen-deficient. Follow this mine's U.S. inspection, carrying, and replacement rules—not the UK or Australian intervals in the films.</p>
       </div>
       <div class="content-section">
         <h3>Hands-On W65 Practice</h3>
@@ -186,10 +186,10 @@ const MODULES_PART_1 = [
           <a class="resource-card" href="https://s7d9.scene7.com/is/content/minesafetyappliances/W65%20Self-Rescuer%20Instruction%20Manual%20-%20EN" target="_blank" rel="noopener noreferrer"><strong>MSA W65 instruction manual</strong><span>Inspection, limitations, and use from MSA</span></a>
         </div>
       </div>
-      <div class="key-box"><strong>Required time for this module:</strong> 3.5 hours (210 minutes) — matches credited classroom hours. Includes the short MSHA Sunshine sting, the full Sunshine Mine case study, the Cleveland Potash W65 film, the 1980 NCB filter-self-rescuer film, instructor-led hands-on practice with the approved trainer, emergency-plan review, and study time. Quiz unlocks only when the full timer finishes. Timer pauses if you switch tabs/apps.</div>
+      <div class="key-box"><strong>Required time for this module:</strong> 3.5 hours (210 minutes) — matches credited classroom hours. Includes the short MSHA Sunshine sting, the full Sunshine Mine case study, the ISH24 MSA self-rescuer video, the 1980 NCB filter-self-rescuer film, instructor-led hands-on practice with the approved trainer, emergency-plan review, and study time. Quiz unlocks only when the full timer finishes. Timer pauses if you switch tabs/apps.</div>
       <div class="video-box">
         <p style="font-weight:600;">Required Attention Time</p>
-        <p style="font-size:0.85rem;color:var(--text-muted);">Complete the Sunshine case study, the Cleveland Potash W65 film, the 1980 NCB filter-self-rescuer film, instructor-led hands-on practice using the approved trainer, and the site emergency-plan review. Full module seat time is 3.5 hours.</p>
+        <p style="font-size:0.85rem;color:var(--text-muted);">Complete the Sunshine case study, the ISH24 MSA self-rescuer video, the 1980 NCB filter-self-rescuer film, instructor-led hands-on practice using the approved trainer, and the site emergency-plan review. Full module seat time is 3.5 hours.</p>
         <div class="timer-display" id="timer-3">210:00</div>
         <button class="btn btn-sm" id="btn-timer-3" onclick="startTimer(3, 210)">Start 3.5-hour Required Timer (210 min)</button>
         <p style="font-size:0.8rem;color:var(--text-muted);margin-top:8px;" id="timer-status-3">Timer not started</p>
@@ -391,6 +391,44 @@ const MODULES_PART_1 = [
         <p>In an August 2024 quarry incident, a contractor fell approximately 21 feet through an opening while installing a material feeder and later died. Use the case to ask: Was the opening controlled? Was safe access maintained? Was the fall-arrest system connected to an acceptable anchorage? Had rescue been planned?</p>
         <p><a href="https://www.msha.gov/data-reports/fatality-reports/2024/august-22-2024-fatality/fatality-alert" target="_blank" rel="noopener">Review the MSHA fatality alert</a> and the <a href="https://www.msha.gov/sites/default/files/Alerts-Hazards/Safety_Alert-Fall_Protection-2025.pdf" target="_blank" rel="noopener">2025 MSHA fall-protection safety alert</a> with the instructor.</p>
         <div class="key-box"><strong>Hands-on verification:</strong> the instructor will demonstrate a pre-use inspection and proper fit using representative Allen Company harnesses, lanyards, and SRLs. Brand-specific labels and instructions always control.</div>
+      </div>
+
+      <div class="content-section official-resource-panel">
+        <div class="official-resource-heading">
+          <div>
+            <span class="resource-badge">Fall protection</span>
+            <span class="resource-badge">Official MSHA safety alert</span>
+            <h3>MSHA Safety Alert: Floor Access Hatches and Openings (December 2026)</h3>
+          </div>
+          <span class="document-meta">1-page PDF · MSHA Safety Alert · December 18, 2026</span>
+        </div>
+        <p>Floor hatches and removable grating at plants, screening towers, and conveyor walkways give access to ladders, sumps, and lower levels, but once they are opened they leave an unguarded fall hazard. MSHA has investigated multiple fatalities where miners stepped through grating that had been removed and never replaced. MSHA's message is direct: flagging and caution tape are not barriers. Every open hatch must be guarded, covered, or physically barricaded until the grating is secured back in place.</p>
+        <ul>
+          <li><strong>Guard every opening immediately:</strong> install railings, barriers, or substantial covers the moment grating or a hatch is removed. Caution tape and flagging alone do not satisfy 30 CFR 56/57.11012 (and 77.204 at surface coal mines).</li>
+          <li><strong>Replace grating before leaving:</strong> never leave an open floor opening unattended. Secure the hatch or grating back in place when the task is complete or work is paused, even briefly.</li>
+          <li><strong>Use fall protection:</strong> maintain 100 percent tie-off when working within reach of an open hatch, and anchor to a point rated for fall arrest.</li>
+          <li><strong>Communicate and examine:</strong> notify everyone in the area, post a sign at every approach, and include open hatches in workplace examinations and shift handoffs.</li>
+          <li><strong>Secure hatches against accidental opening:</strong> use hinged, self-closing, or latched covers that can bear twice the expected load, and keep covers free of mud, ice, and spilled material.</li>
+        </ul>
+        <p>Ask the instructor where floor hatches, removable grating, and floor openings are at this mine's plants and conveyor walkways, what guard, cover, or barricade is used when one is opened, and who is told before it is opened.</p>
+        <div class="resource-grid">
+          <a class="resource-card" href="/assets/docs/msha-2026-12-18-floor-access-hatches-safety-alert.pdf" target="_blank" rel="noopener">
+            <strong>Open the classroom copy ↗</strong>
+            <span>Reliable local copy of the MSHA floor access hatches safety alert</span>
+          </a>
+          <a class="resource-card" href="https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/Safety%20Alert%20-%20Floor%20Access%20Hatches%20and%20Openings.pdf" target="_blank" rel="noopener noreferrer">
+            <strong>Open the official MSHA PDF ↗</strong>
+            <span>Original agency-hosted floor access hatches safety alert</span>
+          </a>
+        </div>
+        <details class="document-embed">
+          <summary>Preview the floor access hatches safety alert in this module</summary>
+          <div class="document-frame-wrap">
+            <object class="document-frame" data="/assets/docs/msha-2026-12-18-floor-access-hatches-safety-alert.pdf#view=FitH" type="application/pdf">
+              <p>Your browser cannot display the PDF here. <a href="/assets/docs/msha-2026-12-18-floor-access-hatches-safety-alert.pdf" target="_blank" rel="noopener">Open the classroom copy</a>.</p>
+            </object>
+          </div>
+        </details>
       </div>
 
       <div class="content-section">
