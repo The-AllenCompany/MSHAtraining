@@ -145,6 +145,14 @@ const REQUIRED_VIDEOS = [
     description: "CDC/NIOSH-branded Roll–Pull–Hold demonstration for correctly inserting soft foam earplugs."
   },
   {
+    id: "xLKKdCdB33A",
+    moduleId: 8,
+    title: "How to Wear Your Filtering Facepiece Respirator",
+    author: "Centers for Disease Control and Prevention (CDC)",
+    durationSeconds: 286,
+    description: "NIOSH demonstration of putting on and taking off a filtering facepiece respirator and performing a user seal check, with tips for proper use and following the manufacturer's instructions."
+  },
+  {
     id: "iX8j7h7bJF4",
     moduleId: 9,
     title: "Arc Flash Fatality",
@@ -908,7 +916,7 @@ const MODULE_VIDEO_SEQUENCE = {
   5: ["H2J5MDUAMTk", "Oaxs7EEIp4k", "GSPRVJsu3_A", "qDDg-CbOTmw", "addOUsx6760", "oJ834e9wDQ4", "-80slHn8zYg", "U4z5RGpH0Pc", "WTBxoZmAqIc", "4MjKwOI2LrE", "Xbgfex8Dz4o", "roF1rTRFErE", "McxLFYRP8Fk", "DfiBLI8lGM8", "kJ6xIsy7WNM", "TEf1Tsx_3MA", "seuWV6qTl4k", "cW85eKNxR7c", "XBVQongE3V0", "RBmYGDwzfWU", "_s2x4dmQgjU", "2cyQ5QTPOek", "9wnDBLifDB4"],
   6: ["m9yYUuMG-kE", "LQIgql3q6Ek", "vWssDu6TkXo", "e8mGpQ9W4_w", "j9DNL0DnKmU", "IGb20ZDbjkY"],
   7: ["8IZCQ05vxeY", "OxOwJC5wHyc", "RxyBImZyFb4", "dIreslbUgwY", "GN3OBFAVHt4", "528dJg0lESM", "1u6c7YMgkB8", "eFTnBiAvxxg", "Ok2p6cUe_sM", "HiakyMAiiaE", "s6Oj2O7P0is", "Mvm4LtNNwxY", "kjCsEVjRrlg"],
-  8: ["1OJUEmUAPmc", "gk-hCHk1z7o", "EebrjWb6QeY", "RTG77LCfQvU", "X5r4upNwIGk", "zM3R_1JceWo"],
+  8: ["1OJUEmUAPmc", "gk-hCHk1z7o", "EebrjWb6QeY", "RTG77LCfQvU", "X5r4upNwIGk", "zM3R_1JceWo", "xLKKdCdB33A"],
   9: ["wal2KP1bbIY", "8OK6XXgtUyc", "dIxfdGSXEQ0", "is77KiZ16_o", "iX8j7h7bJF4"],
   10: ["hQiYjxSC9bI", "7LEqWoK_aS0", "u3nrDb5XjSI", "N8Uq1U3xHP8", "-E_0GU4fm9s"],
   11: ["41K6lWYTjZU", "UIXqBn0Krwc", "aLDvPGSXzrU", "XpdQJ-DqfPY", "lOlGUa3iIwA", "zaliBZlRsaE", "G2Hs51QDszc", "UD2u9LXREWM"],
@@ -977,6 +985,7 @@ const VIDEO_SEQUENCE_TRANSITIONS = {
   "kjCsEVjRrlg": "This is not a second Sunshine. Take ventilation reversal, fire loading, and two-way escapeways — not 1917 equipment. Sunshine is device why (Module 3). Sago is command (Module 6). This is ventilation behavior.",
   "X5r4upNwIGk": "Then apply the same exposure-control mindset to noise, hearing protection, and conservation-program responsibilities.",
   "zM3R_1JceWo": "Finish the health sequence by practicing the Roll–Pull–Hold method that helps soft foam earplugs provide their intended protection.",
+  "xLKKdCdB33A": "After the earplug demonstration, watch how to put on and take off a filtering facepiece respirator and do a user seal check. Follow the manufacturer's instructions for the respirator issued here.",
   "is77KiZ16_o": "Move from basic electrical awareness to the controlled isolation of hazardous energy before service or repair.",
   "iX8j7h7bJF4": "Finish with an arc-flash fatality case that shows why qualification, isolation, verification, and safe boundaries are essential.",
   "41K6lWYTjZU": "Start with what underground mine gases are, where they come from, and why they threaten miners.",
@@ -1101,6 +1110,10 @@ const VIDEO_TRAINING_GUIDANCE = {
   "zM3R_1JceWo": {
     focus: "Watch the complete Roll–Pull–Hold sequence and notice that clean hands, pulling the ear up and back, correct insertion depth, and holding during expansion all affect the seal.",
     scope: "This short CDC/NIOSH-branded demonstration applies to soft foam earplugs. Use the hearing protector selected for the measured exposure and follow its manufacturer instructions and the mine's hearing-conservation program."
+  },
+  "xLKKdCdB33A": {
+    focus: "Watch how to put on and take off a filtering facepiece respirator and how to perform a user seal check.",
+    scope: "This NIOSH video covers an N95-type filtering facepiece. Use the respirator assigned by the mine's respiratory-protection program, and follow that model's manufacturer instructions. An N95 is not a W65 and does not protect against mine gases or oxygen deficiency. A user seal check does not replace a required fit test."
   },
   "iX8j7h7bJF4": { focus: "Recognize the consequences of arc flash and why de-energizing, isolation, verification, boundaries, and qualified work are essential." },
   "wal2KP1bbIY": {
