@@ -359,7 +359,7 @@ test('classroom completion requires an explicit instructor and official-record h
   assert.match(app, /instructorSignoffs/);
 });
 
-test('all 159 active videos (105 embedded + 54 self-hosted) are unique and retired submissions are documented', () => {
+test('all 160 active videos (105 embedded + 55 self-hosted) are unique and retired submissions are documented', () => {
   const context = {};
   new vm.Script(videoLibrary + '\nthis.videos = REQUIRED_VIDEOS; this.firstIds = Array.from(FIRST_VIDEO_BATCH_IDS); this.secondIds = Array.from(SECOND_VIDEO_BATCH_IDS); this.thirdIds = Array.from(THIRD_VIDEO_BATCH_IDS); this.thirdSubmittedIds = Array.from(THIRD_SUBMITTED_VIDEO_IDS); this.contentDuplicates = VIDEO_CONTENT_DUPLICATES; this.preExistingIds = Array.from(PRE_EXISTING_VIDEO_IDS); this.retiredIds = RETIRED_VIDEO_IDS; this.currentIds = Array.from(CURRENT_RESOURCE_VIDEO_IDS);')
     .runInNewContext(context);
@@ -368,9 +368,9 @@ test('all 159 active videos (105 embedded + 54 self-hosted) are unique and retir
   const secondBatch = context.videos.filter(video => context.secondIds.includes(video.id));
   const thirdBatch = context.videos.filter(video => context.thirdIds.includes(video.id));
   const currentResources = context.videos.filter(video => context.currentIds.includes(video.id));
-  assert.equal(context.videos.length, 159);
-  assert.equal(new Set(ids).size, 159);
-  assert.equal(context.videos.filter(video => video.provider === 'self').length, 54);
+  assert.equal(context.videos.length, 160);
+  assert.equal(new Set(ids).size, 160);
+  assert.equal(context.videos.filter(video => video.provider === 'self').length, 55);
   assert.ok(context.videos.every(video => video.moduleId >= 1 && video.moduleId <= 13));
   assert.ok(context.videos.every(video => video.durationSeconds > 0));
   assert.equal(firstBatch.length, 13);
@@ -786,7 +786,7 @@ test('self-hosted Allen Company videos ship with media, captions, posters and th
   const { statSync, existsSync } = await import('node:fs');
   const context = {};
   new vm.Script(videoLibrary + '\nthis.selfVideos = SELF_HOSTED_VIDEOS; this.sequences = MODULE_VIDEO_SEQUENCE;').runInNewContext(context);
-  assert.equal(context.selfVideos.length, 54);
+  assert.equal(context.selfVideos.length, 55);
   const perModule = {};
   for (const video of context.selfVideos) {
     assert.equal(video.provider, 'self');
@@ -799,7 +799,7 @@ test('self-hosted Allen Company videos ship with media, captions, posters and th
     assert.ok(context.sequences[video.moduleId].includes(video.id), `${video.id} is not in the Module ${video.moduleId} sequence`);
     perModule[video.moduleId] = (perModule[video.moduleId] || 0) + 1;
   }
-  assert.deepEqual(perModule, { 1: 8, 2: 4, 3: 2, 5: 1, 6: 8, 7: 1, 8: 5, 9: 5, 10: 4, 11: 5, 12: 11 });
+  assert.deepEqual(perModule, { 1: 8, 2: 4, 3: 2, 5: 1, 6: 8, 7: 1, 8: 5, 9: 5, 10: 4, 11: 5, 12: 12 });
   assert.ok(!/\blex\b|lexington quarry/i.test(JSON.stringify(context.selfVideos)));
   assert.match(app, /function initializeSelfHostedVideo/);
   assert.match(app, /addEventListener\('seeking'/);

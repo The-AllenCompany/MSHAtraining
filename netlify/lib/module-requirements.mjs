@@ -12,6 +12,6 @@ export const MODULE_REQUIREMENTS = {
   9: { seconds: 7200, videos: {"iX8j7h7bJF4":866,"wal2KP1bbIY":561,"is77KiZ16_o":712,"8OK6XXgtUyc":138,"dIxfdGSXEQ0":329,"allen-m9-1":198,"allen-m9-2":535,"allen-m9-3":316,"allen-m9-4":345,"allen-m9-5":282} },
   10: { seconds: 5400, videos: {"hQiYjxSC9bI":1939,"N8Uq1U3xHP8":284,"-E_0GU4fm9s":136,"7LEqWoK_aS0":124,"u3nrDb5XjSI":211,"allen-m10-1":185,"allen-m10-2":167,"allen-m10-3":171,"allen-m10-4":137}, instructorLed: {"key":"classroomFirstAidSession","minutes":90} },
   11: { seconds: 7200, videos: {"zaliBZlRsaE":209,"G2Hs51QDszc":188,"UD2u9LXREWM":909,"aLDvPGSXzrU":250,"41K6lWYTjZU":443,"UIXqBn0Krwc":100,"XpdQJ-DqfPY":640,"lOlGUa3iIwA":114,"allen-m11-1":151,"allen-m11-2":389,"allen-m11-3":268,"allen-m11-4":345,"allen-m11-5":284} },
-  12: { seconds: 10800, videos: {"DUXRvCeqhOU":256,"8XpNhrMrggE":284,"U5p1GdnzEHg":72,"lS7pwuNghq4":122,"allen-m12-1":382,"allen-m12-2":237,"allen-m12-3":312,"allen-m12-4":279,"allen-m12-5":192,"allen-m12-6":234,"allen-m12-7":571,"allen-m12-8":446,"allen-m12-9":422,"allen-m12-10":432,"allen-m12-11":335} },
+  12: { seconds: 10800, videos: {"DUXRvCeqhOU":256,"8XpNhrMrggE":284,"U5p1GdnzEHg":72,"lS7pwuNghq4":122,"allen-m12-1":382,"allen-m12-2":237,"allen-m12-3":312,"allen-m12-4":279,"allen-m12-5":192,"allen-m12-6":234,"allen-m12-7":571,"allen-m12-8":446,"allen-m12-9":422,"allen-m12-10":432,"allen-m12-12":524,"allen-m12-11":335} },
   13: { seconds: 3600, videos: {"QGkT8Ahh1-E":2409,"ZHVAmbOBkrk":379,"Km8XxRCuCho":202,"EQ1OPz1p0U4":332} }
 };

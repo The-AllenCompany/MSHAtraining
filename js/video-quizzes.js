@@ -3389,5 +3389,64 @@ const VIDEO_QUIZZES = {
     "explanation": "A face that looks fine from a distance can still have loose rock hanging in it."
    }
   ]
+ },
+ "allen-m12-12": {
+  "questions": [
+   {
+    "q": "In the incident sequence described in the video, why did the chuck start rotating when the mechanic reached for the starter steel?",
+    "options": [
+     "Forward rotation latches on with one press and returning the control grip to neutral does not turn it off",
+     "The mechanic accidentally bumped the starting switch key inside the cab",
+     "The crane operator started the drill engine remotely",
+     "The centralizer jaws automatically engage rotation when closed"
+    ],
+    "answer": 0,
+    "explanation": "The video explains that forward rotation latches on with one press and stays latched until pressed a second time; returning the control grip to neutral does not turn it off."
+   },
+   {
+    "q": "What does the manufacturer's manual say about the safety lock lever and drifter rotation?",
+    "options": [
+     "Pulling the safety lock lever halfway up stops drifter rotation",
+     "The safety lock lever does not stop drifter rotation, even when pulled fully up",
+     "The safety lock lever automatically shuts off the engine after 10 seconds",
+     "The safety lock lever locks the crane boom in place"
+    ],
+    "answer": 1,
+    "explanation": "The video states that the manufacturer's manual says the safety lock lever does not stop drifter rotation, even when it is pulled fully up, and it does not de-energize the drill."
+   },
+   {
+    "q": "What must be done anytime the mechanic is close to the drill (before lifting the steel, and again before removing the strap and tagline)?",
+    "options": [
+     "Leave the engine at high idle and hold the control grip in neutral",
+     "Raise the safety lock lever while keeping the engine running",
+     "De-energize the drill: controls in neutral, cool-down idle, lock lever fully up, engine stopped, key out, and confirm the chuck is stationary",
+     "Motion to the operator to pause rotation without shutting down"
+    ],
+    "answer": 2,
+    "explanation": "Whenever the mechanic is close to the drill, the drill must be de-energized: controls in neutral, cool-down low idle, safety lock lever raised fully, engine stopped, key removed (to the mechanic or on the dash in view), and confirm the chuck is not rotating."
+   },
+   {
+    "q": "How should the mechanic guide the starter steel into position, and when may the operator start the drill?",
+    "options": [
+     "Guide by holding the lifting strap near the chuck while the operator idles the engine",
+     "Use the crane and a slack tagline with hands clear of the threads, then take hands off and step clear before the operator starts the drill",
+     "Hold the threads directly while the operator jogs forward rotation",
+     "Remove the strap and tagline before seating the steel"
+    ],
+    "answer": 1,
+    "explanation": "With the engine off and key out, the mechanic guides the steel with the crane and a slack tagline (hands on tagline only, clear of threads), then takes hands off and steps clear before the operator restarts the engine to seat the steel from the cab."
+   },
+   {
+    "q": "What must the operator and mechanic do if visual contact between them is lost while the mechanic is near the drill?",
+    "options": [
+     "Continue seating the steel slowly until the mechanic walks back into view",
+     "Use hand motions from behind the truck to signal when to rotate",
+     "Stop the work until visual contact is restored, keeping the drill de-energized",
+     "Sound the horn once and restart the engine"
+    ],
+    "answer": 2,
+    "explanation": "The operator and mechanic must maintain visual contact at all times while the mechanic is near the drill. If visual contact is lost, stop the work until it is restored and keep the drill de-energized."
+   }
+  ]
  }
 };
