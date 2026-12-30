@@ -1945,6 +1945,18 @@ const SELF_HOSTED_VIDEOS = [
     "poster": "/media/posters/allen-m12-10.jpg"
   },
   {
+    "id": "allen-m12-12",
+    "moduleId": 12,
+    "provider": "self",
+    "title": "Furukawa steel change procedure",
+    "author": "The Allen Company",
+    "durationSeconds": 524,
+    "description": "Starter-steel change incident review (from the operator's written witness statement to MSHA, not a finding) and step-by-step de-energize, tagline, and visual-contact procedure for the Furukawa FRD HCR 1800 ED II (Company No. HD-1053).",
+    "src": "/media/videos/allen-m12-12.mp4",
+    "captions": "/media/captions/allen-m12-12.vtt",
+    "poster": "/media/posters/allen-m12-12.jpg"
+  },
+  {
     "id": "allen-m12-11",
     "moduleId": 12,
     "provider": "self",
@@ -1983,7 +1995,7 @@ const SELF_HOSTED_VIDEOS = [
 ];
 REQUIRED_VIDEOS.push(...SELF_HOSTED_VIDEOS);
 const SELF_HOSTED_VIDEO_IDS = new Set(SELF_HOSTED_VIDEOS.map(video => video.id));
-Object.entries({"1": ["allen-m1-1", "allen-m1-2", "allen-m1-4", "allen-m1-5", "allen-m1-6", "allen-m1-7", "allen-m1-8", "allen-m1-9"], "2": ["allen-m2-1", "allen-m2-2", "allen-m2-3", "allen-m2-4"], "3": ["allen-m3-1", "allen-m3-2"], "6": ["allen-m6-1", "allen-m6-2", "allen-m6-3", "allen-m6-4", "allen-m6-5", "allen-m6-6", "allen-m6-7", "allen-m6-8"], "8": ["allen-m8-1", "allen-m8-2", "allen-m8-3", "allen-m8-4", "allen-m8-5"], "9": ["allen-m9-1", "allen-m9-2", "allen-m9-3", "allen-m9-4", "allen-m9-5"], "10": ["allen-m10-1", "allen-m10-2", "allen-m10-3", "allen-m10-4"], "11": ["allen-m11-1", "allen-m11-2", "allen-m11-3", "allen-m11-4", "allen-m11-5"], "12": ["allen-m12-1", "allen-m12-2", "allen-m12-3", "allen-m12-4", "allen-m12-5", "allen-m12-6", "allen-m12-7", "allen-m12-8", "allen-m12-9", "allen-m12-10", "allen-m12-11"], "5": ["allen-m5-1"], "7": ["allen-m7-1"]}).forEach(([moduleId, ids]) => {
+Object.entries({"1": ["allen-m1-1", "allen-m1-2", "allen-m1-4", "allen-m1-5", "allen-m1-6", "allen-m1-7", "allen-m1-8", "allen-m1-9"], "2": ["allen-m2-1", "allen-m2-2", "allen-m2-3", "allen-m2-4"], "3": ["allen-m3-1", "allen-m3-2"], "6": ["allen-m6-1", "allen-m6-2", "allen-m6-3", "allen-m6-4", "allen-m6-5", "allen-m6-6", "allen-m6-7", "allen-m6-8"], "8": ["allen-m8-1", "allen-m8-2", "allen-m8-3", "allen-m8-4", "allen-m8-5"], "9": ["allen-m9-1", "allen-m9-2", "allen-m9-3", "allen-m9-4", "allen-m9-5"], "10": ["allen-m10-1", "allen-m10-2", "allen-m10-3", "allen-m10-4"], "11": ["allen-m11-1", "allen-m11-2", "allen-m11-3", "allen-m11-4", "allen-m11-5"], "12": ["allen-m12-1", "allen-m12-2", "allen-m12-3", "allen-m12-4", "allen-m12-5", "allen-m12-6", "allen-m12-7", "allen-m12-8", "allen-m12-9", "allen-m12-10", "allen-m12-12", "allen-m12-11"], "5": ["allen-m5-1"], "7": ["allen-m7-1"]}).forEach(([moduleId, ids]) => {
   MODULE_VIDEO_SEQUENCE[moduleId] = (MODULE_VIDEO_SEQUENCE[moduleId] || []).concat(ids);
 });
 Object.assign(VIDEO_SEQUENCE_TRANSITIONS, {
@@ -2038,6 +2050,7 @@ Object.assign(VIDEO_SEQUENCE_TRANSITIONS, {
   "allen-m12-8": "When an exam misses loose ground, the result can be fatal; this real MSHA report shows how.",
   "allen-m12-9": "From the face to the dump: a second MSHA report, this time about a berm that couldn't stop a truck.",
   "allen-m12-10": "The third report moves to the plant, where a conveyor started while a miner was working on it.",
+  "allen-m12-12": "Now bring energy isolation to our own drill fleet: a starter-steel change incident and the step-by-step de-energize, tagline, and visual-contact procedure for the Furukawa HCR 1800 ED II.",
   "allen-m12-11": "In each of these cases, someone could have stopped the job; here's how you do it.",
   "allen-m5-1": "After the general hazards, here is what has actually hurt people at our own operations.",
   "allen-m7-1": "Now bring ground control down to our own mines: what we check and how."
@@ -2246,6 +2259,10 @@ Object.assign(VIDEO_TRAINING_GUIDANCE, {
   "allen-m12-10": {
     "focus": "Stopped is not locked: lock, tag, block, try.",
     "scope": "Case study from a public MSHA report, used for training only; no blame beyond the report's findings. Your site's plans always override this video."
+  },
+  "allen-m12-12": {
+    "focus": "De-energize with key out before approaching the drill, maintain visual contact, use a tagline, and step clear before restart.",
+    "scope": "Company task-training procedure and incident review (operator witness statement, not an MSHA finding). Follow the Furukawa operator's manual and your site's task-training procedure."
   },
   "allen-m12-11": {
     "focus": "When and how to stop unsafe work.",
