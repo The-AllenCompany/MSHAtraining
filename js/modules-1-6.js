@@ -305,6 +305,46 @@ const MODULES_PART_1 = [
           </div>
         </details>
       </div>
+      <div class="content-section official-resource-panel">
+        <div class="official-resource-heading">
+          <div>
+            <span class="resource-badge">Conveyor safety</span>
+            <span class="resource-badge">Official MSHA safety alert</span>
+            <h3>MSHA Safety Alert: Recent Increase in Belt Conveyor Accidents (December 2026)</h3>
+          </div>
+          <span class="document-meta">1-page PDF · MSHA Safety Alert · December 22, 2026</span>
+        </div>
+        <p>In 2026, there have been 35 serious injuries, including two fatal accidents involving belt conveyors. Belt conveyor systems are an important method of material haulage at mines and present potential hazards to miners working near their moving components. Fatal accidents and serious injuries related to working near or maintaining belt conveyors continue to occur at underground and surface mines. The risk can be reduced by following safe work practices during operation and maintenance and by installing proper physical safeguards on the equipment.</p>
+        <p>In one fatal accident, a miner died after becoming entangled between the moving belt conveyor and a belt scraper while attempting to clean material from the troughing rollers of the stacker belt. In the other, a miner died when he contacted a moving belt conveyor at the belt tail roller.</p>
+        <ul>
+          <li><strong>Guard moving parts:</strong> install and maintain adequate guarding to prevent any contact between miners and moving parts of a belt conveyor, including rollers and head and tail areas.</li>
+          <li><strong>Never work on a moving belt conveyor:</strong> this includes maintenance and cleaning of belt conveyor components.</li>
+          <li><strong>Lock out and block the belt:</strong> de-energize, lock out, tag out, and block belt conveyors against hazardous motion before performing repairs or maintenance.</li>
+          <li><strong>Cross only at designated points:</strong> never cross under or over a belt conveyor unless at a designated and protected point.</li>
+          <li><strong>Know the emergency shut-offs:</strong> know where the emergency shut-off devices for belt conveyors are and how to use them. Test emergency shut-off devices frequently.</li>
+          <li><strong>Warn before startup:</strong> install audible and visible warning systems to signal the start of a belt conveyor.</li>
+          <li><strong>Set procedures and train miners:</strong> establish policies and procedures for performing specific tasks on belt conveyors and ensure all miners are trained.</li>
+        </ul>
+        <p>Ask the instructor where the designated, protected belt conveyor crossings and emergency shut-off devices are at this mine, and what this mine's procedure is for locking out and blocking a belt before maintenance or cleaning.</p>
+        <div class="resource-grid">
+          <a class="resource-card" href="/assets/docs/msha-2026-12-22-belt-conveyor-accidents-safety-alert.pdf" target="_blank" rel="noopener">
+            <strong>Open the classroom copy ↗</strong>
+            <span>Reliable local copy of the MSHA belt conveyor accidents safety alert</span>
+          </a>
+          <a class="resource-card" href="https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/Safety%20Alert%20-%20Belt%20Conveyor%20Safety%202026.pdf" target="_blank" rel="noopener noreferrer">
+            <strong>Open the official MSHA PDF ↗</strong>
+            <span>Original agency-hosted belt conveyor accidents safety alert</span>
+          </a>
+        </div>
+        <details class="document-embed">
+          <summary>Preview the belt conveyor accidents safety alert in this module</summary>
+          <div class="document-frame-wrap">
+            <object class="document-frame" data="/assets/docs/msha-2026-12-22-belt-conveyor-accidents-safety-alert.pdf#view=FitH" type="application/pdf">
+              <p>Your browser cannot display the PDF here. <a href="/assets/docs/msha-2026-12-22-belt-conveyor-accidents-safety-alert.pdf" target="_blank" rel="noopener">Open the classroom copy</a>.</p>
+            </object>
+          </div>
+        </details>
+      </div>
       <div class="content-section">
         <h3>Communications & Warning Signals</h3>
         <p>Know how to use the mine communication system (phones, radios, leaky feeder, etc.) and the meaning of all warning signals and directional signs. In an emergency, clear, calm communication saves lives.</p>

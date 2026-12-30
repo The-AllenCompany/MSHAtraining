@@ -117,6 +117,26 @@ test('December 2026 MSHA floor access hatches safety alert is hosted locally in 
   assert.match(moduleFive, /100 percent tie-off/);
 });
 
+test('December 2026 MSHA belt conveyor accidents safety alert is hosted locally in the Module 4 transportation section', () => {
+  const file = 'msha-2026-12-22-belt-conveyor-accidents-safety-alert.pdf';
+  const full = path.join(root, 'assets', 'docs', file);
+  assert.ok(fs.existsSync(full), `${file} is in assets/docs`);
+  assert.equal(fs.readFileSync(full).subarray(0, 5).toString(), '%PDF-', `${file} is a real PDF`);
+  const start = modulesPartOne.indexOf('id: 4,');
+  const end = modulesPartOne.indexOf('\n    id: 5,', start + 1);
+  assert.ok(start !== -1 && end > start, 'module 4 boundaries exist');
+  const moduleFour = modulesPartOne.slice(start, end);
+  assert.ok(moduleFour.includes(`href="/assets/docs/${file}"`), `${file} is linked from module 4`);
+  assert.ok(moduleFour.includes(`data="/assets/docs/${file}#view=FitH"`), `${file} is previewed in module 4`);
+  assert.ok(moduleFour.includes('https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/Safety%20Alert%20-%20Belt%20Conveyor%20Safety%202026.pdf'));
+  const transportStart = moduleFour.indexOf('<h3>Transportation Controls</h3>');
+  const alertAt = moduleFour.indexOf('Recent Increase in Belt Conveyor Accidents (December 2026)');
+  const communicationsAt = moduleFour.indexOf('<h3>Communications & Warning Signals</h3>');
+  assert.ok(transportStart !== -1 && alertAt > transportStart && alertAt < communicationsAt, 'alert sits after the transportation content and before communications');
+  assert.match(moduleFour, /35 serious injuries/);
+  assert.match(moduleFour, /de-energize, lock out, tag out, and block belt conveyors/i);
+});
+
 test('trial-ready resources include the official miners rights handout and three site aerial views', () => {
   assert.ok(fs.existsSync(path.join(root, 'assets', 'docs', 'msha-miners-rights-trifold.pdf')));
   assert.match(modulesPartOne, /\/assets\/docs\/msha-miners-rights-trifold\.pdf/);
