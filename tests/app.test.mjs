@@ -99,6 +99,26 @@ test('November 2026 MSHA alerts and final reports are hosted locally in their mo
   assert.match(modulesPartTwo, /section-56\.3200/);
 });
 
+test('MSHA case studies distinguish Part 57 surface program scope from Part 48 new task training', () => {
+  const context = {};
+  new vm.Script(modulesSource + '\nthis.modules = MODULES;').runInNewContext(context);
+  const moduleFour = context.modules.find(module => module.id === 4).content;
+  const moduleTwelve = context.modules.find(module => module.id === 12).content;
+  assert.match(moduleFour, /surface mobile equipment at the surface areas of our underground mines/);
+  assert.match(moduleFour, /57\.23000–57\.23004 require a written Surface Mobile Equipment Safety Program/);
+  assert.match(moduleFour, /does not require every mine to install a particular technology/);
+  assert.match(moduleFour, /not MSHA's final findings/);
+  assert.doesNotMatch(moduleFour, /MSHA has not yet released its final report/);
+  assert.match(moduleTwelve, /Section 48\.7\(a\) and \(b\)/);
+  assert.match(moduleTwelve, /12 months before assignment/);
+  assert.match(moduleTwelve, /Section 48\.7\(c\)/);
+  assert.match(moduleTwelve, /A change in conditions alone does not automatically make every routine task a new assignment/);
+  assert.match(moduleTwelve, /56\.9201 and § 56\.23003\(a\)\(1\)/);
+  assert.match(moduleTwelve, /section-57\.9201/);
+  assert.match(moduleTwelve, /section-57\.23003/);
+  assert.match(moduleTwelve, /did not identify the lack of task training as a contributing cause/);
+});
+
 test('December 2026 MSHA floor access hatches safety alert is hosted locally in the Module 5 fall protection section', () => {
   const file = 'msha-2026-12-18-floor-access-hatches-safety-alert.pdf';
   const full = path.join(root, 'assets', 'docs', file);
