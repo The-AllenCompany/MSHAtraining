@@ -277,13 +277,13 @@ const MODULES_PART_1 = [
           </div>
           <span class="document-meta">1-page PDF · MSHA Fatality Alert</span>
         </div>
-        <p>On October 5, 2026, a miner died after a front-end loader struck him while he was crossing an equipment travelway. MSHA lists it as the 26th mining death of 2026 and the seventh classified as powered haulage. This alert is based on preliminary information. MSHA has not yet released its final report on the cause.</p>
+        <p>On October 5, 2026, a miner died after a front-end loader struck him while he was crossing an equipment travelway. The alert identifies it as the 26th mining death reported in 2026 and the seventh classified as powered haulage. This alert reflects preliminary information, not MSHA's final findings about the accident or its cause.</p>
         <p>This is the blind-area lesson above in real life. A person on foot crossing in front of or beside a loader can be in the shaded zone where the operator cannot see them. A backup alarm, a mirror, or eye contact does not prove the operator knows you are there.</p>
         <ul>
           <li><strong>Talk before you move:</strong> when you work near mobile equipment, tell the operator where you are going and make sure they acknowledge you before you step into the travelway.</li>
           <li><strong>Keep people and machines apart:</strong> MSHA calls for traffic-control rules that cut down how often people on foot are around mobile equipment, such as marked walkways and set crossing points. Use the crossings your site provides. Do not take a shortcut across a travelway.</li>
           <li><strong>Be seen at night:</strong> work areas need good lighting, and miners need high-visibility reflective clothing. Keep the reflective material clean enough to work.</li>
-          <li><strong>Train operators and use technology:</strong> operators must be trained on their machine using the manufacturer's manual. MSHA also asks mines to look at proximity detection and to have a written Surface Mobile Equipment Safety Program that covers struck-by hazards, traffic, operator visibility, and training.</li>
+          <li><strong>Train operators and use technology:</strong> train miners to operate their assigned equipment safely, in accordance with the manufacturer's manual. For surface mobile equipment at the surface areas of our underground mines, 30 CFR §§ 57.23000–57.23004 require a written Surface Mobile Equipment Safety Program. The operator must develop, implement, and update it to address equipment-related hazards, maintenance and repairs, feasible safety technology, and training. The program must evaluate whether to adopt feasible technologies such as proximity detection; the rule does not require every mine to install a particular technology. Follow the mine's traffic-control and mobile equipment procedures underground as well as on the surface.</li>
         </ul>
         <p>Ask the instructor where people on foot cross travelways at this mine, how crossings are marked, and what radio or signal procedure is used to get an operator's acknowledgment.</p>
         <div class="resource-grid">
@@ -294,6 +294,10 @@ const MODULES_PART_1 = [
           <a class="resource-card" href="https://www.msha.gov/sites/default/files/Data_Reports/Fatals/Enforcement/2026/October%205%2C%202026%20-%20Fatality%20Alert.pdf" target="_blank" rel="noopener noreferrer">
             <strong>Open the official MSHA PDF ↗</strong>
             <span>Original agency-hosted fatality alert</span>
+          </a>
+          <a class="resource-card" href="https://www.ecfr.gov/current/title-30/section-57.23003" target="_blank" rel="noopener noreferrer">
+            <strong>30 CFR § 57.23003</strong>
+            <span>Written safety program for surface mobile equipment at underground mines' surface areas</span>
           </a>
         </div>
         <details class="document-embed">
